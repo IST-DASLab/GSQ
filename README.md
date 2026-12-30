@@ -92,7 +92,7 @@ The GSQ precision is controlled by the `quantization.gsq_bits` config key:
 | Qwen3-MoE             | `Qwen3MoeWrapper` / `Qwen3MoeDistributedWrapper`       | MoE, expert-parallel, 128 experts (Qwen3-235B-A22B and Qwen3-30B-A3B)  |
 | Qwen3.5/3.6            | `Qwen35Wrapper`                                         | Dense                                                                  |
 | Qwen3.5/3.6-MoE           | `Qwen35MoeWrapper` / `Qwen35MoeDistributedWrapper`     | MoE, hybrid attention, shared experts (35B-A3B / 122B-A10B / 397B-A17B)|
-| Gemma-4-35B            | `Gemma4Wrapper`                                         | Dense                                                                  |
+| Gemma-4-31B            | `Gemma4Wrapper`                                         | Dense                                                                  |
 | Kimi K2 / K2.5        | `KimiK2Wrapper` / `KimiK2DistributedWrapper`           | MoE, expert-parallel; K2.5 has 384 experts (~260 GB)                    |
 
 **Qwen3.5-MoE** requires `transformers >= 5.3` (this currently conflicts with Kimi-K2.5; swap as needed per run).
